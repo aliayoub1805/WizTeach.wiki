@@ -3,7 +3,7 @@ Privacy Policy
 
 تطبيق Wiz Teach /Wiz Teach Lite
 
-هدف هذا التطبيق هو تعليم اللغة الانكليزية بسهولة لناطقي اللغة العربية
+هدف هذا التطبيق هو تعليم اللغة العبرية بسهولة لناطقي اللغة العربية
 
 السياسات والصلاحيات التي يستخدمها هذا التطبيق من جهازك
 
@@ -25,7 +25,7 @@ Policies and privacy
 
 Implementation Wiz Teach / Wiz Teach Lite
 
- The goal of this application is to teach English easily to the Arabic language learners
+ The goal of this application is to teach Hebrew easily to the Arabic language learners
 
 _ ** Policies and authorities used by this application from your device ** _
 
